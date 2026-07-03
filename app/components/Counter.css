@@ -1,0 +1,76 @@
+.Counter{
+    border: 2px solid #3498db;
+    border-radius:12px;
+    padding:20px;
+    text-align: center;
+    background-color:#f8f9fa;
+    min-width:250px;
+    box-shadow:0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.counter__label{
+    color:#7f8c8d;
+    margin:0 0 8px 0;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+.counter__value{
+    font-weight:bold;
+    color:#2c3e50;
+    margin:8px 0;
+    transition: all 0.3s ease;
+}
+.counter__action{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin: 10px 0;
+}
+.counter__btn{
+    width:40px;
+    height:40px;
+    border:none;
+    border-radius:50%;
+    font-weight:bold;
+    cursor:pointer;
+    transition: all 0.3s ease;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.counter__btn:hover{
+    transform: scale(1.1);
+}
+.counter__btn:active{
+    transform: scale(0.95);
+}
+.counter__btn--increment{
+    background-color:#2ecc71;
+    color:white;
+}
+.counter__btn--decrement{
+    background-color:#e74c3c;
+    color:white;
+}
+.counter__btn--decrement:hover{
+    background-color:#c0392b;
+}
+.counter__btn--reset{
+    margin:4px 0;
+    background-color:  rgb(55, 17, 65);
+    color:white;
+}
+.counter__btn--reset:hover {
+  background-color: #7f8c8d;
+}
+.counter__btn--increment {
+  background-color: #27ae60;
+  color: white;
+}
+.counter__btn--increment:hover {
+  background-color: #229954;
+}
+.counter__info {
+  font-size: 0.875rem;
+  color: #95a5a6;
+  margin: 0.5rem 0 0 0;
+}

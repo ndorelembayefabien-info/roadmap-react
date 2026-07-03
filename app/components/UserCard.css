@@ -1,0 +1,23 @@
+.user-card{
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    min-width: 200px;
+}
+.user-card__name{
+    font-size: 16px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin: 0 0 10px 0;
+}
+.user-card__age{
+    color: #34495e;
+    margin: 8px 0;
+}
+.user-card__status{
+    font-weight: 500;
+    color: #16a085;
+    margin: 8px 0;
+}

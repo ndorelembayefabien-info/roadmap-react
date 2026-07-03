@@ -1,0 +1,63 @@
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  max-width: 500px;
+}
+.todo-list__item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #ecf0f1;
+  background-color: white;
+  transition: background-color 0.2s;
+}
+.todo-list__item:hover {
+  background-color: #f8f9fa;
+}
+.todo-list__checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #3498db;
+}
+.todo-list__text {
+  flex: 1;
+  font-size: 1rem;
+  color: #2c3e50;
+  transition: all 0.2s;
+}
+.todo-list__text--completed {
+  text-decoration: line-through;
+  color: #95a5a6;
+}
+.todo-list__delete {
+  padding: 0.5rem;
+  width: 80px;
+  height: 30px;
+  border: none;
+  border-radius: 50%;
+  background-color: #e74c3c;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.todo-list__delete:hover {
+  background-color: #c0392b;
+  transform: scale(1.1);
+}
+.todo-list__empty {
+  text-align: center;
+  padding: 2rem;
+  color: #95a5a6;
+}
+.todo-list__empty-hint {
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+}
