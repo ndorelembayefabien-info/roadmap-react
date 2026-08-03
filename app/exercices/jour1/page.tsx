@@ -70,7 +70,11 @@ export default function Jour1Page() {
           {products.map((product) => (
             <ProductCard
               key={product.id}
-              {...product}
+              {...product} // avec spread
+              /* Sans spread: 
+              title={product.title}
+              price={product.price}
+             ... toutes les autres props */
               onBuy={handleBuy}
             />
           ))}

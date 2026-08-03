@@ -1,0 +1,187 @@
+.todo-reducer {
+    border: 2px solid #e74c3c;
+    border-radius: 12px;
+    padding: 1.5rem;
+    background: white;
+    max-width: 500px;
+    margin: 0 auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.todo-reducer__title {
+    font-size: 1.2rem;
+    color: #2c3e50;
+    margin: 0 0 1rem 0;
+    text-align: center;
+}
+
+.todo-reducer__title i {
+    color: #e74c3c;
+}
+
+.todo-reducer__stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 0.5rem;
+    background: #f8f9fa;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.todo-reducer__stat {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #2c3e50;
+}
+
+.todo-reducer__stat i {
+    margin-right: 0.3rem;
+}
+
+.todo-reducer__stat--completed {
+    color: #27ae60;
+}
+
+.todo-reducer__stat--remaining {
+    color: #e74c3c;
+}
+
+.todo-reducer__form {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.todo-reducer__input {
+    flex: 1;
+    padding: 0.5rem 0.8rem;
+    border: 2px solid #dfe6e9;
+    border-radius: 6px;
+    font-size: 0.9rem;
+}
+
+.todo-reducer__input:focus {
+    border-color: #e74c3c;
+    outline: none;
+}
+
+.todo-reducer__add-btn {
+    padding: 0.5rem 1rem;
+    background: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.todo-reducer__add-btn:hover {
+    background: #c0392b;
+}
+
+.todo-reducer__empty {
+    text-align: center;
+    color: #6c757d;
+    padding: 1rem;
+}
+
+.todo-reducer__empty i {
+    margin-right: 0.3rem;
+}
+
+.todo-reducer__list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1rem 0;
+}
+
+.todo-reducer__item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0.75rem;
+    border-bottom: 1px solid #e9ecef;
+    transition: background 0.2s;
+}
+
+.todo-reducer__item:hover {
+    background: #f8f9fa;
+}
+
+.todo-reducer__item--done .todo-reducer__text {
+    text-decoration: line-through;
+    color: #6c757d;
+}
+
+.todo-reducer__text {
+    flex: 1;
+    font-size: 0.95rem;
+    color: #2c3e50;
+}
+
+.todo-reducer__item-actions {
+    display: flex;
+    gap: 0.3rem;
+}
+
+.todo-reducer__btn {
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.todo-reducer__btn:hover {
+    transform: scale(1.1);
+}
+
+.todo-reducer__btn--toggle {
+    background: #27ae60;
+    color: white;
+}
+
+.todo-reducer__btn--toggle:hover {
+    background: #229954;
+}
+
+.todo-reducer__btn--delete {
+    background: #e74c3c;
+    color: white;
+}
+
+.todo-reducer__btn--delete:hover {
+    background: #c0392b;
+}
+
+.todo-reducer__clear-btn {
+    width: 100%;
+    padding: 0.6rem;
+    background: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+}
+
+.todo-reducer__clear-btn:hover {
+    background: #c0392b;
+}

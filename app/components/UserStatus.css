@@ -1,0 +1,94 @@
+.user-status {
+    padding: 1rem;
+    border-radius: 8px;
+    border: 2px solid #e9ecef;
+    background: white;
+}
+
+.user-status--connected {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.user-status--form {
+    max-width: 400px;
+}
+
+.user-status__info {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.user-status__icon {
+    font-size: 1.5rem;
+    color: #3498db;
+}
+
+.user-status__name {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.user-status__email {
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+.user-status__fields {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.user-status__input {
+    padding: 0.5rem 0.8rem;
+    border: 2px solid #dfe6e9;
+    border-radius: 6px;
+    font-size: 0.9rem;
+}
+
+.user-status__input:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+.user-status__btn {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.user-status__btn:hover {
+    transform: translateY(-2px);
+}
+
+.user-status__btn--login {
+    background: #3498db;
+    color: white;
+}
+
+.user-status__btn--login:hover {
+    background: #2980b9;
+}
+
+.user-status__btn--logout {
+    background: #e74c3c;
+    color: white;
+}
+
+.user-status__btn--logout:hover {
+    background: #c0392b;
+}

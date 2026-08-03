@@ -1,0 +1,129 @@
+.jour5-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.jour5-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 0.25rem;
+    border-bottom: 3px solid #9b59b6;
+    padding-bottom: 0.5rem;
+}
+
+.jour5-title i {
+    color: #9b59b6;
+}
+
+.jour5-subtitle {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #6c757d;
+    margin-bottom: 2rem;
+}
+
+.jour5-subtitle i {
+    color: #9b59b6;
+}
+
+.jour5-section {
+    margin-bottom: 2.5rem;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e9ecef;
+}
+
+.jour5-section-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #f1f3f5;
+}
+
+.jour5-section-title i {
+    color: #9b59b6;
+    margin-right: 0.5rem;
+}
+
+.jour5-card {
+    padding: 1rem;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+.jour5-demo-text {
+    font-size: 1rem;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+.jour5-demo-text i {
+    color: #3498db;
+}
+
+.jour5-explications {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+}
+
+.jour5-explication-card {
+    padding: 1rem;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #9b59b6;
+}
+
+.jour5-explication-card h4 {
+    margin: 0 0 0.25rem 0;
+    font-size: 0.95rem;
+    color: #2c3e50;
+}
+
+.jour5-explication-card h4 i {
+    color: #9b59b6;
+    margin-right: 0.3rem;
+}
+
+.jour5-explication-card code {
+    display: block;
+    padding: 0.4rem 0.6rem;
+    background: #1a1a2e;
+    color: #e0e0e0;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-family: 'Courier New', monospace;
+    margin: 0.25rem 0;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-break: break-word;
+    border-left: 3px solid #9b59b6;
+}
+
+.jour5-explication-card p {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin: 0.25rem 0;
+}
+
+@media (max-width: 600px) {
+    .jour5-container {
+        padding: 1rem;
+    }
+    
+    .jour5-title {
+        font-size: 1.8rem;
+    }
+    
+    .jour5-explications {
+        grid-template-columns: 1fr;
+    }
+}

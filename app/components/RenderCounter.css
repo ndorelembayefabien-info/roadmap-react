@@ -1,0 +1,152 @@
+.render-counter {
+    border: 2px solid #e67e22;
+    border-radius: 12px;
+    padding: 1.5rem;
+    background: white;
+    max-width: 500px;
+    margin: 0 auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.render-counter__title {
+    font-size: 1.3rem;
+    color: #2c3e50;
+    margin: 0 0 1rem 0;
+    text-align: center;
+}
+
+.render-counter__title i {
+    color: #e67e22;
+}
+
+.render-counter__stats {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.render-counter__stat {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.3rem 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.render-counter__stat:last-child {
+    border-bottom: none;
+}
+
+.render-counter__stat--highlight {
+    background: #fff3cd;
+    padding: 0.5rem;
+    border-radius: 4px;
+    margin-top: 0.3rem;
+}
+
+.render-counter__stat-label {
+    color: #6c757d;
+    font-weight: 500;
+}
+
+.render-counter__stat-label i {
+    margin-right: 0.3rem;
+    color: #e67e22;
+}
+
+.render-counter__stat-value {
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+.render-counter__stat--highlight .render-counter__stat-value {
+    color: #e67e22;
+    font-size: 1.1rem;
+}
+
+.render-counter__actions {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.5rem;
+}
+
+.render-counter__btn {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    flex: 1;
+    min-width: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+}
+
+.render-counter__btn:hover {
+    transform: translateY(-2px);
+}
+
+.render-counter__btn--primary {
+    background: #3498db;
+    color: white;
+}
+
+.render-counter__btn--primary:hover {
+    background: #2980b9;
+}
+
+.render-counter__btn--secondary {
+    background: #95a5a6;
+    color: white;
+}
+
+.render-counter__btn--secondary:hover {
+    background: #7f8c8d;
+}
+
+.render-counter__btn--danger {
+    background: #e74c3c;
+    color: white;
+}
+
+.render-counter__btn--danger:hover {
+    background: #c0392b;
+}
+
+.render-counter__toggle {
+    padding: 0.4rem 1rem;
+    background: #f1f3f5;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: background 0.3s;
+    margin-top: 0.5rem;
+}
+
+.render-counter__toggle:hover {
+    background: #e9ecef;
+}
+
+.render-counter__info {
+    margin-top: 0.5rem;
+    padding: 0.75rem;
+    background: #f8f9fa;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+.render-counter__info p {
+    margin: 0.2rem 0;
+}
+
+.render-counter__info i {
+    color: #3498db;
+    margin-right: 0.3rem;
+}

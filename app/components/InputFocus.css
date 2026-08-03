@@ -1,0 +1,82 @@
+.input-focus {
+    border: 2px solid #3498db;
+    border-radius: 12px;
+    padding: 1.5rem;
+    background: white;
+    max-width: 500px;
+    margin: 0 auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.input-focus__title {
+    font-size: 1.3rem;
+    color: #2c3e50;
+    margin: 0 0 1rem 0;
+    text-align: center;
+}
+
+.input-focus__title i {
+    color: #3498db;
+}
+
+.input-focus__form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.input-focus__group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.input-focus__group label {
+    font-weight: 600;
+    color: #2c3e50;
+    font-size: 0.9rem;
+}
+
+.input-focus__input {
+    padding: 0.6rem 0.8rem;
+    border: 2px solid #dfe6e9;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.input-focus__input:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+.input-focus__hint {
+    font-size: 0.8rem;
+    color: #27ae60;
+    margin: 0;
+}
+
+.input-focus__hint i {
+    margin-right: 0.3rem;
+}
+
+.input-focus__btn {
+    padding: 0.7rem 1.5rem;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.input-focus__btn:hover {
+    background: #2980b9;
+}

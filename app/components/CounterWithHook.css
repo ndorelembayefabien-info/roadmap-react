@@ -1,0 +1,86 @@
+.counter-hook {
+    border: 2px solid #3498db;
+    border-radius: 12px;
+    padding: 1.5rem;
+    background: white;
+    max-width: 300px;
+    margin: 0 auto;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.counter-hook__title {
+    font-size: 1.1rem;
+    color: #2c3e50;
+    margin: 0 0 0.5rem 0;
+}
+
+.counter-hook__title i {
+    color: #3498db;
+}
+
+.counter-hook__value {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin: 0.5rem 0;
+}
+
+.counter-hook__actions {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+.counter-hook__btn {
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.counter-hook__btn:hover {
+    transform: scale(1.1);
+}
+
+.counter-hook__btn--increment {
+    background: #27ae60;
+    color: white;
+}
+
+.counter-hook__btn--decrement {
+    background: #e74c3c;
+    color: white;
+}
+
+.counter-hook__btn--reset {
+    background: #95a5a6;
+    color: white;
+}
+
+.counter-hook__info {
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid #e9ecef;
+    font-size: 0.8rem;
+    color: #6c757d;
+}
+
+.counter-hook__info p {
+    margin: 0.2rem 0;
+}
+
+.counter-hook__info i {
+    margin-right: 0.3rem;
+    color: #3498db;
+}
+
+.counter-hook__info strong {
+    color: #2c3e50;
+}

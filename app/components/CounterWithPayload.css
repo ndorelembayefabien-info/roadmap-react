@@ -1,0 +1,132 @@
+.counter-payload {
+    border: 2px solid #3498db;
+    border-radius: 12px;
+    padding: 1.5rem;
+    background: white;
+    max-width: 450px;
+    margin: 0 auto;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.counter-payload__title {
+    font-size: 1.2rem;
+    color: #2c3e50;
+    margin: 0 0 0.5rem 0;
+}
+
+.counter-payload__title i {
+    color: #3498db;
+}
+
+.counter-payload__value {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin: 0.5rem 0;
+}
+
+.counter-payload__controls {
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    background: #f8f9fa;
+    border-radius: 6px;
+}
+
+.counter-payload__controls label {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    color: #2c3e50;
+    font-weight: 500;
+    flex-wrap: wrap;
+}
+
+.counter-payload__controls input {
+    width: 60px;
+    padding: 0.3rem 0.5rem;
+    border: 2px solid #dfe6e9;
+    border-radius: 4px;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.counter-payload__controls input:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+.counter-payload__actions {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.counter-payload__btn {
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.counter-payload__btn:hover {
+    transform: translateY(-2px);
+}
+
+.counter-payload__btn--increment {
+    background: #27ae60;
+    color: white;
+}
+
+.counter-payload__btn--increment:hover {
+    background: #229954;
+}
+
+.counter-payload__btn--decrement {
+    background: #e74c3c;
+    color: white;
+}
+
+.counter-payload__btn--decrement:hover {
+    background: #c0392b;
+}
+
+.counter-payload__btn--reset {
+    background: #95a5a6;
+    color: white;
+}
+
+.counter-payload__btn--reset:hover {
+    background: #7f8c8d;
+}
+
+.counter-payload__info {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e9ecef;
+    font-size: 0.85rem;
+    color: #6c757d;
+    text-align: left;
+}
+
+.counter-payload__info p {
+    margin: 0.2rem 0;
+}
+
+.counter-payload__info i {
+    margin-right: 0.3rem;
+    color: #3498db;
+}
+
+.counter-payload__info strong {
+    color: #2c3e50;
+}

@@ -28,7 +28,7 @@ export default function HomePage() {
       titre: 'useEffect', 
       description: 'Effets de bord et appels API', 
       date: 'Jour 3', 
-      completed: false,
+      completed: true,
       icon: 'fa-sync'
     },
     { 
@@ -36,16 +36,32 @@ export default function HomePage() {
       titre: 'useRef', 
       description: 'Accès au DOM et valeurs persistantes', 
       date: 'Jour 4', 
-      completed: false,
+      completed: true,
       icon: 'fa-bullseye'
     },
     { 
       id: 5, 
-      titre: 'Context API', 
-      description: 'Gestion d\'état global sans prop drilling', 
+      titre: 'useContext', 
+      description: 'Partage de données sans prop drilling', 
       date: 'Jour 5', 
-      completed: false,
+      completed: true,
       icon: 'fa-globe'
+    },
+    { 
+      id: 6, 
+      titre: 'useReducer', 
+      description: 'Gestion d\'état complexe', 
+      date: 'Jour 6', 
+      completed: true,
+      icon: 'fa-code-branch'
+    },
+    { 
+      id: 7, 
+      titre: 'Custom Hooks', 
+      description: 'Création de hooks personnalisés', 
+      date: 'Jour 7', 
+      completed: true,
+      icon: 'fa-tools'
     },
   ];
 
@@ -68,6 +84,7 @@ export default function HomePage() {
           </p>
         </div>
       </header>
+
       <section className="home-section">
         <div className="home-card home-card--progress">
           <div className="home-progress-header">
@@ -88,6 +105,7 @@ export default function HomePage() {
           <p className="home-progress-percentage">{progression}% complété</p>
         </div>
       </section>
+
       <section className="home-section">
         <div className="home-stats">
           <div className="home-stat-card">
@@ -113,6 +131,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
       <section className="home-section">
         <h2 className="home-section-title">
           <i className="fas fa-book" style={{ marginRight: '0.5rem', color: '#667eea' }}></i>
@@ -152,6 +171,7 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+
       <footer className="home-footer">
         <p className="home-footer-text">
           <i className="fas fa-quote-left" style={{ marginRight: '0.5rem', color: '#667eea', opacity: 0.5 }}></i>

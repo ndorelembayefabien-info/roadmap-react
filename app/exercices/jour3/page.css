@@ -1,0 +1,175 @@
+/* app/exercices/jour3/page.css */
+
+.jour3-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.jour3-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 0.25rem;
+  border-bottom: 3px solid #f39c12;
+  padding-bottom: 0.5rem;
+}
+
+.jour3-subtitle {
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #6c757d;
+  margin-bottom: 2rem;
+}
+
+/* ===== SECTIONS ===== */
+.jour3-section {
+  margin-bottom: 2.5rem;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e9ecef;
+}
+
+.jour3-section-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #f1f3f5;
+}
+
+/* ===== CONTROLS ===== */
+.jour3-controls {
+  display: flex;
+  gap: 2rem;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.jour3-control-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.jour3-control-group label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #2c3e50;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.jour3-control-group select {
+  padding: 0.4rem 0.8rem;
+  border: 2px solid #dfe6e9;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  background: white;
+  cursor: pointer;
+}
+
+.jour3-control-group select:focus {
+  border-color: #667eea;
+  outline: none;
+}
+
+.jour3-control-group input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #667eea;
+}
+
+/* ===== MESSAGE ===== */
+.jour3-message {
+  padding: 2rem;
+  text-align: center;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 2px dashed #dee2e6;
+}
+
+.jour3-message p {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #6c757d;
+}
+
+.jour3-message-hint {
+  font-size: 0.85rem !important;
+  color: #adb5bd !important;
+  margin-top: 0.25rem !important;
+}
+
+/* ===== EXPLICATIONS ===== */
+.jour3-explications {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.jour3-explication-card {
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.jour3-explication-card h4 {
+  margin: 0 0 0.25rem 0;
+  font-size: 0.95rem;
+  color: #2c3e50;
+}
+
+.jour3-explication-card code {
+  display: block;
+  padding: 0.4rem 0.6rem;
+  background: #e9ecef;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  color: #2c3e50;
+  margin: 0.25rem 0;
+  overflow-x: auto;
+}
+
+.jour3-explication-card p {
+  font-size: 0.9rem;
+  color: #6c757d;
+  margin: 0.25rem 0;
+}
+
+.jour3-explication-example {
+  font-style: italic;
+  color: #667eea !important;
+  font-size: 0.85rem !important;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  .jour3-container {
+    padding: 1rem;
+  }
+  
+  .jour3-title {
+    font-size: 1.8rem;
+  }
+  
+  .jour3-controls {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  .jour3-explications {
+    grid-template-columns: 1fr;
+  }
+}

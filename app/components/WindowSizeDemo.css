@@ -1,0 +1,78 @@
+.window-size-demo {
+    border: 2px solid #e74c3c;
+    border-radius: 12px;
+    padding: 1.5rem;
+    background: white;
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.window-size-demo__title {
+    font-size: 1.1rem;
+    color: #2c3e50;
+    margin: 0 0 1rem 0;
+}
+
+.window-size-demo__title i {
+    color: #e74c3c;
+}
+
+.window-size-demo__values {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 1rem;
+}
+
+.window-size-demo__value {
+    display: flex;
+    flex-direction: column;
+}
+
+.window-size-demo__label {
+    font-size: 0.75rem;
+    color: #6c757d;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.window-size-demo__number {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+.window-size-demo__bar {
+    width: 100%;
+    height: 8px;
+    background: #e9ecef;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+}
+
+.window-size-demo__bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #e74c3c, #3498db, #27ae60);
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+
+.window-size-demo__info {
+    font-size: 0.8rem;
+    color: #6c757d;
+}
+
+.window-size-demo__info p {
+    margin: 0.2rem 0;
+}
+
+.window-size-demo__info i {
+    margin-right: 0.3rem;
+    color: #e74c3c;
+}
+
+.window-size-demo__info strong {
+    color: #2c3e50;
+}

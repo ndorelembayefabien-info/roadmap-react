@@ -1,0 +1,142 @@
+.jour6-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.jour6-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 0.25rem;
+    border-bottom: 3px solid #9b59b6;
+    padding-bottom: 0.5rem;
+}
+
+.jour6-title i {
+    color: #9b59b6;
+    margin-right: 0.5rem;
+}
+
+.jour6-subtitle {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #6c757d;
+    margin-bottom: 2rem;
+}
+
+.jour6-subtitle i {
+    color: #9b59b6;
+    margin-right: 0.3rem;
+}
+
+.jour6-section {
+    margin-bottom: 2.5rem;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e9ecef;
+}
+
+.jour6-section-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #f1f3f5;
+}
+
+.jour6-section-title i {
+    color: #9b59b6;
+    margin-right: 0.5rem;
+}
+
+.jour6-controls {
+    display: flex;
+    gap: 2rem;
+    padding: 0.75rem 1rem;
+    background: #f8f9fa;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.jour6-controls label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #2c3e50;
+    cursor: pointer;
+}
+
+.jour6-controls input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: #9b59b6;
+}
+
+.jour6-explications {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+}
+
+.jour6-explication-card {
+    padding: 1rem;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #9b59b6;
+}
+
+.jour6-explication-card h4 {
+    margin: 0 0 0.25rem 0;
+    font-size: 0.95rem;
+    color: #2c3e50;
+}
+
+.jour6-explication-card h4 i {
+    color: #9b59b6;
+    margin-right: 0.3rem;
+}
+
+.jour6-explication-card code {
+    display: block;
+    padding: 0.4rem 0.6rem;
+    background: #1a1a2e;
+    color: #e0e0e0;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-family: 'Courier New', monospace;
+    margin: 0.25rem 0;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-break: break-word;
+    border-left: 3px solid #9b59b6;
+}
+
+.jour6-explication-card p {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin: 0.25rem 0;
+}
+
+@media (max-width: 600px) {
+    .jour6-container {
+        padding: 1rem;
+    }
+    
+    .jour6-title {
+        font-size: 1.8rem;
+    }
+    
+    .jour6-explications {
+        grid-template-columns: 1fr;
+    }
+}
